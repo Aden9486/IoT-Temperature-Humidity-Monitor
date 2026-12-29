@@ -1,0 +1,10 @@
+COMPONENTS REQUIRED
+
+1. ESP8266 NodeMCU Development Board
+2. DHT11 Temperature and Humidity Sensor
+3. Breadboard
+4. Jumper Wires
+5. 10k Ohm Resistor
+6. Micro USB Cable
+7. Wi-Fi Connection
+8. Computer with Arduino IDE
