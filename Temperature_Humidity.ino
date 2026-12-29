@@ -8,7 +8,7 @@ const char* ssid = "YOUR_WIFI_NAME";
 const char* password = "YOUR_WIFI_PASSWORD";
 
 // ThingSpeak details
-unsigned long channelID = YOUR_CHANNEL_ID;
+unsigned long channelID = 0;
 const char* apiKey = "YOUR_WRITE_API_KEY";
 
 // DHT11 sensor
