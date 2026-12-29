@@ -1,0 +1,26 @@
+ESP8266 NODEMCU - DHT11 CONNECTIONS
+
+DHT11 VCC  → NodeMCU 3V3
+DHT11 GND  → NodeMCU GND
+DHT11 DATA → NodeMCU D4 (GPIO2)
+
+10K RESISTOR:
+Connect between DHT11 VCC and DATA.
+
+POWER:
+NodeMCU powered through USB.
+
+DATA FLOW:
+DHT11 Sensor
+     |
+     v
+ESP8266 NodeMCU
+     |
+     v
+Wi-Fi Connection
+     |
+     v
+ThingSpeak Cloud
+     |
+     v
+Temperature and Humidity Display
